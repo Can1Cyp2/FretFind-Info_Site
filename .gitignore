@@ -1,0 +1,50 @@
+# Real keys. .env.example is the only one safe to commit, being placeholders.
+.env
+.env.*
+!.env.example
+
+# Supabase CLI writes the linked project ref and local credentials here.
+supabase/.temp/
+supabase/.branches/
+.supabase/
+
+# Certificates and private keys of any kind.
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+service-account*.json
+
+# Build output and dependencies
+node_modules/
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+.vite/
+
+# Logs and caches
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.cache/
+
+# Editor and OS noise
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.local
